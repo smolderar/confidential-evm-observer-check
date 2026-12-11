@@ -77,6 +77,7 @@ def get(url, params=None, tries=9):
 
 
 RPC_USED = Counter()
+CROSS = []
 
 
 def rpc(method, params, rounds=4):
@@ -87,6 +88,9 @@ def rpc(method, params, rounds=4):
             try:
                 r = S.post(url, json={"jsonrpc": "2.0", "id": 1, "method": method, "params": params}, timeout=90)
                 j = r.json()
+                if not isinstance(j, dict):
+                    errs.append(f"{url}: HTTP {r.status_code} {str(j)[:120]}")
+                    continue
                 if j.get("result") is not None:
                     ETH_RPCS.remove(url)
                     ETH_RPCS.insert(0, url)
@@ -98,6 +102,22 @@ def rpc(method, params, rounds=4):
         log(f"rpc round {i + 1}/{rounds} failed for {method}: {errs[-3:]}")
         time.sleep(5 + 10 * i)
     raise RuntimeError(f"RPC failed: {method} ({errs[-len(ETH_RPCS):]})")
+
+
+def rpc_two(method, params):
+    """Ask other public endpoints than the one just used; returns [(url, result)] (at most 2) for a cross-check."""
+    got = []
+    for url in list(ETH_RPCS)[1:]:
+        try:
+            r = S.post(url, json={"jsonrpc": "2.0", "id": 1, "method": method, "params": params}, timeout=90)
+            j = r.json()
+            if isinstance(j, dict) and isinstance(j.get("result"), list):
+                got.append((url, j["result"]))
+                if len(got) == 2:
+                    break
+        except (requests.RequestException, ValueError):
+            pass
+    return got
 
 
 def pages(url, params=None, sleep=0.12):
@@ -221,8 +241,12 @@ def scan_zama():
         b = ETH_FROM_BLOCK
         while b <= ETH_TO_BLOCK:
             e = min(b + ETH_STEP - 1, ETH_TO_BLOCK)
-            res = rpc("eth_getLogs", [{"address": tk["wrapper"], "topics": [CONF_TRANSFER_TOPIC],
-                                       "fromBlock": hex(b), "toBlock": hex(e)}])
+            q = [{"address": tk["wrapper"], "topics": [CONF_TRANSFER_TOPIC], "fromBlock": hex(b), "toBlock": hex(e)}]
+            res = rpc("eth_getLogs", q)
+            second = [(u, len(x)) for u, x in rpc_two("eth_getLogs", q)]
+            CROSS.append({"token": name, "from": b, "to": e, "used": len(res), "second_opinion": second})
+            if any(n != len(res) for _, n in second):
+                log(f"Zama: count mismatch {name} {b}-{e}: {len(res)} vs {second}")
             for l in res:
                 t = l["topics"]
                 events.append({"token": name, "tx": l["transactionHash"], "block": int(l["blockNumber"], 16),
@@ -241,7 +265,7 @@ def scan_zama():
         if i % 100 == 0:
             log(f"Zama receipts: {i}/{len(tx_hashes)}")
         time.sleep(0.1)
-    return {"rpc_used": dict(RPC_USED), "from_block": ETH_FROM_BLOCK, "to_block": ETH_TO_BLOCK, "tokens": ZAMA_TOKENS,
+    return {"rpc_used": dict(RPC_USED), "log_count_cross_check": CROSS, "from_block": ETH_FROM_BLOCK, "to_block": ETH_TO_BLOCK, "tokens": ZAMA_TOKENS,
             "events": events, "receipts": receipts, "receipts_capped_at": ETH_MAX_RECEIPTS}
 
 
