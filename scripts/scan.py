@@ -8,6 +8,7 @@ import json
 import os
 import sys
 import time
+from collections import Counter
 from datetime import datetime, timezone
 
 import requests
@@ -23,7 +24,9 @@ RAYLS_API = "https://testnet-explorer.rayls.com/api/v2"
 ENYGMA_RELAY = "0x57029f958917C80Db8cce0ab02d380fE9778B6c3"
 RAYLS_CUTOFF_BLOCK = 28_050_000
 
-ETH_RPC = "https://ethereum-rpc.publicnode.com"
+ETH_RPCS = ["https://eth.blockscout.com/api/eth-rpc", "https://eth.drpc.org", "https://1rpc.io/eth",
+            "https://eth.llamarpc.com", "https://rpc.mevblocker.io", "https://eth-mainnet.public.blastapi.io",
+            "https://cloudflare-eth.com", "https://ethereum-rpc.publicnode.com"]
 CONF_TRANSFER_TOPIC = "0x67500e8d0ed826d2194f514dd0d8124f35648ab6e3fb5e6ed867134cffe661e9"
 ERC20_TRANSFER_TOPIC = "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
 ZAMA_TOKENS = {
@@ -73,19 +76,28 @@ def get(url, params=None, tries=9):
     raise RuntimeError(f"GET failed: {url} {params} ({err})")
 
 
-def rpc(method, params, tries=7):
-    err = None
-    for i in range(tries):
-        try:
-            r = S.post(ETH_RPC, json={"jsonrpc": "2.0", "id": 1, "method": method, "params": params}, timeout=90)
-            j = r.json()
-            if "result" in j:
-                return j["result"]
-            err = j.get("error")
-        except (requests.RequestException, ValueError) as e:
-            err = str(e)
-        time.sleep(2 + 3 * i)
-    raise RuntimeError(f"RPC failed: {method} ({err})")
+RPC_USED = Counter()
+
+
+def rpc(method, params, rounds=4):
+    """Public Ethereum endpoints, tried in order; the one that answers moves to the front."""
+    errs = []
+    for i in range(rounds):
+        for url in list(ETH_RPCS):
+            try:
+                r = S.post(url, json={"jsonrpc": "2.0", "id": 1, "method": method, "params": params}, timeout=90)
+                j = r.json()
+                if j.get("result") is not None:
+                    ETH_RPCS.remove(url)
+                    ETH_RPCS.insert(0, url)
+                    RPC_USED[url] += 1
+                    return j["result"]
+                errs.append(f"{url}: {str(j.get('error'))[:120]}")
+            except (requests.RequestException, ValueError) as e:
+                errs.append(f"{url}: {str(e)[:120]}")
+        log(f"rpc round {i + 1}/{rounds} failed for {method}: {errs[-3:]}")
+        time.sleep(5 + 10 * i)
+    raise RuntimeError(f"RPC failed: {method} ({errs[-len(ETH_RPCS):]})")
 
 
 def pages(url, params=None, sleep=0.12):
@@ -197,6 +209,12 @@ def scan_own():
 
 
 def scan_zama():
+    for _ in range(60):  # the window is fixed in PLAN.md; wait until it is final (12 blocks past its end)
+        head = int(rpc("eth_blockNumber", []), 16)
+        if head >= ETH_TO_BLOCK + 12:
+            break
+        log(f"Zama: head {head}, waiting for block {ETH_TO_BLOCK + 12}")
+        time.sleep(60)
     log("Zama: eth_getLogs")
     events = []
     for name, tk in ZAMA_TOKENS.items():
@@ -223,7 +241,7 @@ def scan_zama():
         if i % 100 == 0:
             log(f"Zama receipts: {i}/{len(tx_hashes)}")
         time.sleep(0.1)
-    return {"rpc": ETH_RPC, "from_block": ETH_FROM_BLOCK, "to_block": ETH_TO_BLOCK, "tokens": ZAMA_TOKENS,
+    return {"rpc_used": dict(RPC_USED), "from_block": ETH_FROM_BLOCK, "to_block": ETH_TO_BLOCK, "tokens": ZAMA_TOKENS,
             "events": events, "receipts": receipts, "receipts_capped_at": ETH_MAX_RECEIPTS}
 
 
@@ -269,8 +287,8 @@ def main():
     import traceback
     started = datetime.now(timezone.utc).isoformat(timespec="seconds")
     files, errors = {}, {}
-    for name, fn in (("own_txs.json", scan_own), ("zama_ethereum.json", scan_zama),
-                     ("oasis_sapphire.json", scan_sapphire), ("rayls_enygma_public.json", scan_rayls)):
+    for name, fn in (("own_txs.json", scan_own), ("oasis_sapphire.json", scan_sapphire),
+                     ("rayls_enygma_public.json", scan_rayls), ("zama_ethereum.json", scan_zama)):
         try:
             files[name] = dump(name, fn())
         except Exception:

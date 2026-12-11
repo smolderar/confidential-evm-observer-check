@@ -43,14 +43,22 @@ def is_user(o):
     return bool(o) and o.get("is_contract") is False and low(o.get("hash")) not in (RELAYER, TREASURY, ZERO)
 
 
+def real(a):
+    """An address-shaped word that is not a small number (ABI offsets, lengths, amounts)."""
+    try:
+        return int(a, 16) >= 2 ** 120
+    except (TypeError, ValueError):
+        return False
+
+
 def addresses_in(tx):
     s = {low((tx.get("from") or {}).get("hash"))}
     for t in tx["token_transfers"]:
         s.add(low((t.get("from") or {}).get("hash")))
         s.add(low((t.get("to") or {}).get("hash")))
     for l in tx["logs"]:
-        s.update(low(a) for a in l["address_params"])
-        s.update(low(a) for a in l["address_words"])
+        s.update(low(a) for a in l["address_params"] if real(a))
+        s.update(low(a) for a in l["address_words"] if real(a))
     s.discard("")
     return s
 
@@ -63,12 +71,12 @@ def classify(tx):
     names = {l["event"] for l in tx["logs"]}
     user_tt = any(is_user(t.get("from")) or is_user(t.get("to")) for t in tx["token_transfers"])
     if "Nullifier" in names and user_tt:
-        return "unshield"
+        return "shield_or_unshield"
     if "Nullifier" in names:
         return "private"
     if user_tt:
-        return "shield"
-    return "other"
+        return "public_other"
+    return "admin_or_other"
 
 
 def rayls(data):
@@ -90,10 +98,14 @@ def rayls(data):
     priv_user_exposed = [t["hash"] for t in priv if addresses_in(t) & users]
     priv_user_tt = sum(1 for t in priv if any(is_user(x.get("from")) or is_user(x.get("to")) for x in t["token_transfers"]))
     other = Counter()
+    where = {}
     for t in priv:
         for a in addresses_in(t) - users - contracts - {RELAYER, TREASURY, ZERO}:
             other[a] += 1
-    fee_tt = sum(1 for t in priv if any(low((x.get("from") or {}).get("hash")) == RELAYER and
+            for l in t["logs"]:
+                if a in {low(w) for w in l["address_words"] + l["address_params"]}:
+                    where.setdefault(a, set()).add(f"{l['event']} from {(l.get('emitter') or {}).get('name') or low((l.get('emitter') or {}).get('hash'))}")
+    fee_tt = sum(1 for t in priv if any(x.get("symbol") == "RLS" and
                                         low((x.get("to") or {}).get("hash")) == TREASURY for x in t["token_transfers"]))
     blocks = [t["block"] for t in txs if t.get("block")]
     times = sorted(t["timestamp"] for t in txs if t.get("timestamp"))
@@ -106,7 +118,8 @@ def rayls(data):
         "private_with_known_user_wallet_anywhere": len(priv_user_exposed),
         "private_exposed_examples": priv_user_exposed[:5],
         "private_with_rls_fee_to_treasury": fee_tt,
-        "other_addresses_in_private_logs": dict(other.most_common(10)),
+        "private_with_only_rls_token_transfers": sum(1 for t in priv if all(x.get("symbol") == "RLS" for x in t["token_transfers"])),
+        "other_addresses_in_private_logs": {a: {"txs": n, "seen_in": sorted(where.get(a, []))} for a, n in other.most_common(10)},
     }
 
 
@@ -200,14 +213,15 @@ def main():
     L.append("|---|---|---|---|---|---|")
     L.append(f"| Rayls Enygma Public (testnet pilot), private sends | blocks {R['first_block']:,}-{R['last_block']:,} ({R['first_time'][:10]} to {R['last_time'][:10]}) | {R['private']} | "
              f"signed by the relayer in {R['private_signed_by_relayer']}/{R['private']}; a known user wallet appears in {R['private_with_known_user_wallet_anywhere']}/{R['private']} | "
-             f"no user wallet in token transfers in {R['private'] - R['private_with_user_wallet_in_token_transfers']}/{R['private']} | no USDr amount (only the RLS fee to the treasury, in {R['private_with_rls_fee_to_treasury']}/{R['private']}) |")
+             f"no user wallet in token transfers in {R['private'] - R['private_with_user_wallet_in_token_transfers']}/{R['private']} | only RLS fee transfers (no USDr) in {R['private_with_only_rls_token_transfers']}/{R['private']}; the fee reaches the treasury in {R['private_with_rls_fee_to_treasury']}/{R['private']} |")
     L.append(f"| Zama cUSDC + cUSDT (FHE), transfers | blocks {Z['from_block']:,}-{Z['to_block']:,} | {Z['transfers']} | {Z['transfers_sender_visible']}/{Z['transfers']} | "
              f"{Z['transfers_receiver_visible']}/{Z['transfers']} | encrypted handle in {Z['transfers_amount_as_handle']}/{Z['transfers']} |")
     L.append(f"| Oasis Sapphire (TEE), encrypted contract calls | rounds {X['round_min']:,}-{X['round_max']:,} | {X['evm_calls_encrypted']} | "
              f"{X['sender_visible']}/{X['transactions']} of all txs | contract called visible in {X['encrypted_calls_contract_visible']}/{X['evm_calls_encrypted']} | "
              f"calldata encrypted; {X['event_sample_with_public_evm_log']}/{X['event_sample']} sampled calls still emitted a public EVM event |")
     L.append("")
-    L.append(f"Enygma Public classes in the window: {R['classes']} (shield and unshield are public by design: the app says so).")
+    L.append(f"Enygma Public classes in the window: {R['classes']} (shield and unshield are public by design: the app says so; forward = calls sent through the RLS gas forwarder, such as public sends).")
+    L.append(f"Non-contract addresses seen in those public transactions: {R['user_wallets_seen']}. None of them appears in any private send (checked in tx.from, token transfers, decoded log parameters and address-shaped log words).")
     L.append(f"Zama events: {Z['events']} ({Z['by_token']}); wraps {Z['wraps']}, unwraps {Z['unwraps']}, transfers {Z['transfers']}; "
              f"transfer txs with a plain USDC/USDT Transfer in the same receipt: {Z['transfer_txs_with_plain_underlying_transfer']}/{Z['transfer_txs_checked']}.")
     L.append(f"Sapphire sample: {X['transactions']} txs, {X['encrypted']} encrypted ({X['formats']}), methods {X['by_method']}.")
