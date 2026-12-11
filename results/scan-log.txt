@@ -1,32 +1,24 @@
-20:03:49 Sapphire: Nexus transactions
-20:04:32 Rayls: listing EnygmaRelay transactions
-20:05:40 Rayls: 750 transactions up to block 28050000
-20:05:43 Rayls: 0/750
-20:06:15 Rayls: 50/750
-20:06:43 Rayls: 100/750
-20:07:09 Rayls: 150/750
-20:07:39 Rayls: 200/750
-20:08:10 Rayls: 250/750
-20:08:39 Rayls: 300/750
-20:09:08 Rayls: 350/750
-20:09:35 Rayls: 400/750
-20:10:02 Rayls: 450/750
-20:10:30 Rayls: 500/750
-20:10:57 Rayls: 550/750
-20:11:29 Rayls: 600/750
-20:11:59 Rayls: 650/750
-20:12:50 Rayls: 700/750
-20:13:32 Zama: eth_getLogs
-20:13:45 ERROR in zama_ethereum.json: Traceback (most recent call last):
-  File "/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py", line 293, in main
-    files[name] = dump(name, fn())
-                             ^^^^
-  File "/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py", line 224, in scan_zama
-    res = rpc("eth_getLogs", [{"address": tk["wrapper"], "topics": [CONF_TRANSFER_TOPIC],
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py", line 90, in rpc
-    if j.get("result") is not None:
-       ^^^^^
-AttributeError: 'str' object has no attribute 'get'
-
-20:13:45 finished with errors in ['zama_ethereum.json']
+20:17:29 Sapphire: Nexus transactions
+20:18:12 Rayls: listing EnygmaRelay transactions
+20:19:40 Rayls: 750 transactions up to block 28050000
+20:19:41 Rayls: 0/750
+20:20:13 Rayls: 50/750
+20:20:54 Rayls: 100/750
+20:21:29 Rayls: 150/750
+20:22:01 Rayls: 200/750
+20:22:30 Rayls: 250/750
+20:22:58 Rayls: 300/750
+20:23:26 Rayls: 350/750
+20:23:55 Rayls: 400/750
+20:24:24 Rayls: 450/750
+20:24:54 Rayls: 500/750
+20:25:24 Rayls: 550/750
+20:25:54 Rayls: 600/750
+20:26:24 Rayls: 650/750
+20:26:56 Rayls: 700/750
+20:27:25 Zama: eth_getLogs
+20:28:19 Zama: 925 ConfidentialTransfer events
+20:28:19 Zama receipts: 0/207
+20:29:41 Zama receipts: 100/207
+20:29:57 Zama receipts: 200/207
+20:29:58 done

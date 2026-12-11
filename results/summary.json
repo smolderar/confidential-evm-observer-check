@@ -1,0 +1,257 @@
+{
+ "manifest": {
+  "errors": {},
+  "finished_utc": "2026-12-11T20:29:58+00:00",
+  "runner": "https://github.com/smolderar/confidential-evm-observer-check/actions/runs/48867178770",
+  "sha256": {
+   "oasis_sapphire.json": "f2293d39c0b1e6015c87bab8385e9d7da55cd893ca1c4dae99dfd94d592cca91",
+   "own_txs.json": "8f3f8c277bf32eeebb06f9f45502c2af38ee6d7138ef8eaf2d21ac14f3c552a9",
+   "rayls_enygma_public.json": "69edd793aca4ecfb24d783d427bb20325dd25a1f9ef3e5f1756a5ced40df669c",
+   "zama_ethereum.json": "d30944f307eb52c59ab88294a29c3dd2f7e5479d4e94135b420b3a4b8ac84899"
+  },
+  "started_utc": "2026-12-11T20:17:20+00:00"
+ },
+ "oasis_sapphire": {
+  "by_method": {
+   "": 69,
+   "consensus.Delegate": 1,
+   "consensus.Deposit": 5,
+   "consensus.Withdraw": 2,
+   "evm.Call": 388,
+   "rofl.Register": 1530,
+   "roflmarket.InstanceCreate": 1,
+   "roflmarket.InstanceExecuteCmds": 3,
+   "roflmarket.InstanceTopUp": 1
+  },
+  "encrypted": 113,
+  "encrypted_calls_contract_visible": 113,
+  "event_sample": 113,
+  "event_sample_with_public_evm_log": 107,
+  "evm_calls": 388,
+  "evm_calls_encrypted": 113,
+  "formats": {
+   "encrypted/x25519-deoxysii": 113
+  },
+  "round_max": 17041516,
+  "round_min": 16997596,
+  "sender_visible": 2000,
+  "transactions": 2000
+ },
+ "own_transactions": {
+  "my_wallets": [
+   "0x62e5d40127799a24cd90b5f91f40d0db86c1ce95",
+   "0x709c06a466f237708697d4933835e5236e04189e",
+   "0x9fc05c427c7359331b5e4f5c4dfda302c91963e8"
+  ],
+  "rows": [
+   {
+    "amount_usdr": "1.00",
+    "block": 27980792,
+    "commitments": 3,
+    "encrypted_notes": 3,
+    "found": true,
+    "gas_used": "2387231",
+    "hash": "0xb58d470f2f0b4dd66d58c2d36e1fdacac7621a63c6d8ec534a58a9a4fe216af2",
+    "input_bytes": 6916,
+    "kind": "shield",
+    "logs": 17,
+    "my_wallet_visible": true,
+    "nullifiers": 1,
+    "rls_to_treasury_wei": [
+     "20160000000000000000"
+    ],
+    "signed_by": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "time": "2026-12-11T09:15:58.000000Z",
+    "usdr_transfers": 3
+   },
+   {
+    "amount_usdr": "0.12",
+    "block": 27981389,
+    "commitments": 4,
+    "encrypted_notes": 4,
+    "found": true,
+    "gas_used": "2651685",
+    "hash": "0x58a602cfe9375be1846b09c389087b15758781162584371164f8d170333f885d",
+    "input_bytes": 7812,
+    "kind": "private",
+    "logs": 13,
+    "my_wallet_visible": false,
+    "nullifiers": 2,
+    "rls_to_treasury_wei": [
+     "20880000000000000000"
+    ],
+    "signed_by": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "time": "2026-12-11T09:21:26.000000Z",
+    "usdr_transfers": 0
+   },
+   {
+    "amount_usdr": "0.07",
+    "block": 28037618,
+    "commitments": 3,
+    "encrypted_notes": 2,
+    "found": true,
+    "gas_used": "2561367",
+    "hash": "0xdfd7232f19aeb173ffe3dfa999f0b112a4e7fbcfc4406194ff8ba6af341d1790",
+    "input_bytes": 6148,
+    "kind": "unshield",
+    "logs": 16,
+    "my_wallet_visible": true,
+    "nullifiers": 2,
+    "rls_to_treasury_wei": [
+     "23040000000000000000"
+    ],
+    "signed_by": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "time": "2026-12-11T17:54:30.000000Z",
+    "usdr_transfers": 2
+   },
+   {
+    "amount_usdr": "0.01",
+    "block": 28040497,
+    "commitments": 4,
+    "encrypted_notes": 4,
+    "found": true,
+    "gas_used": "2514054",
+    "hash": "0x3d6eb5cb898ece5533229115e64c8a06635531c103d61c8e792a4361d9163795",
+    "input_bytes": 7812,
+    "kind": "private",
+    "logs": 13,
+    "my_wallet_visible": false,
+    "nullifiers": 2,
+    "rls_to_treasury_wei": [
+     "20880000000000000000"
+    ],
+    "signed_by": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "time": "2026-12-11T18:20:43.000000Z",
+    "usdr_transfers": 0
+   },
+   {
+    "amount_usdr": "1.00",
+    "block": 28040781,
+    "commitments": 4,
+    "encrypted_notes": 4,
+    "found": true,
+    "gas_used": "2476804",
+    "hash": "0xdd3434e4f51a3ed7d967e81e93203bb4d0712aa462754d925f880bd33c68d2ec",
+    "input_bytes": 7812,
+    "kind": "private",
+    "logs": 13,
+    "my_wallet_visible": false,
+    "nullifiers": 2,
+    "rls_to_treasury_wei": [
+     "20880000000000000000"
+    ],
+    "signed_by": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "time": "2026-12-11T18:23:19.000000Z",
+    "usdr_transfers": 0
+   },
+   {
+    "amount_usdr": "2.50",
+    "block": 28041063,
+    "commitments": 4,
+    "encrypted_notes": 4,
+    "found": true,
+    "gas_used": "2540161",
+    "hash": "0xd018a1d84fd56f6d93dd4bcfed3097f8970b6bd86a975188aa59432b6f226480",
+    "input_bytes": 7812,
+    "kind": "private",
+    "logs": 13,
+    "my_wallet_visible": false,
+    "nullifiers": 2,
+    "rls_to_treasury_wei": [
+     "20880000000000000000"
+    ],
+    "signed_by": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "time": "2026-12-11T18:25:53.000000Z",
+    "usdr_transfers": 0
+   },
+   {
+    "amount_usdr": "0.12",
+    "block": 28041492,
+    "commitments": 4,
+    "encrypted_notes": 4,
+    "found": true,
+    "gas_used": "2476840",
+    "hash": "0xc539981ae12e3db97c3f277b8bd1d8580b7fdc0682217b00cbd43642571d87ac",
+    "input_bytes": 7812,
+    "kind": "private",
+    "logs": 13,
+    "my_wallet_visible": false,
+    "nullifiers": 2,
+    "rls_to_treasury_wei": [
+     "20880000000000000000"
+    ],
+    "signed_by": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "time": "2026-12-11T18:29:48.000000Z",
+    "usdr_transfers": 0
+   },
+   {
+    "amount_usdr": "0.05",
+    "block": 28046610,
+    "commitments": 0,
+    "encrypted_notes": 0,
+    "found": true,
+    "gas_used": "221094",
+    "hash": "0xb40cc27ed38f19e9ee5c9e460fa9be43a943b88457ce17c7f8752d6c1214161a",
+    "input_bytes": 1252,
+    "kind": "public",
+    "logs": 11,
+    "my_wallet_visible": true,
+    "nullifiers": 0,
+    "rls_to_treasury_wei": [
+     "1495137600000000000"
+    ],
+    "signed_by": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "time": "2026-12-11T19:16:25.000000Z",
+    "usdr_transfers": 1
+   }
+  ]
+ },
+ "rayls_enygma_public": {
+  "classes": {
+   "admin_or_other": 3,
+   "forward": 270,
+   "private": 165,
+   "shield_or_unshield": 312
+  },
+  "cutoff_block": 28050000,
+  "first_block": 25711709,
+  "first_time": "2026-11-27T00:00:53.000000Z",
+  "last_block": 28049892,
+  "last_time": "2026-12-11T19:46:19.000000Z",
+  "other_addresses_in_private_logs": {
+   "0x0b5d2d03449df2d00ebefefe0b010c2ff02fcb0a": {
+    "seen_in": [
+     "PriceUsed from SignedRlsRate"
+    ],
+    "txs": 165
+   }
+  },
+  "private": 165,
+  "private_exposed_examples": [],
+  "private_signed_by_relayer": 165,
+  "private_with_known_user_wallet_anywhere": 0,
+  "private_with_only_rls_token_transfers": 165,
+  "private_with_rls_fee_to_treasury": 165,
+  "private_with_user_wallet_in_token_transfers": 0,
+  "transactions": 750,
+  "user_wallets_seen": 284
+ },
+ "zama_ethereum": {
+  "by_token": {
+   "cUSDC": 627,
+   "cUSDT": 298
+  },
+  "events": 925,
+  "from_block": 26559000,
+  "to_block": 26609000,
+  "transfer_txs_checked": 207,
+  "transfer_txs_with_plain_erc20_event_from_wrapper": 0,
+  "transfer_txs_with_plain_underlying_transfer": 12,
+  "transfers": 511,
+  "transfers_amount_as_handle": 511,
+  "transfers_receiver_visible": 511,
+  "transfers_sender_visible": 511,
+  "unwraps": 216,
+  "wraps": 198
+ }
+}

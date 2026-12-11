@@ -1,13 +1,12 @@
 {
- "errors": {
-  "zama_ethereum.json": "Traceback (most recent call last):\n  File \"/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py\", line 293, in main\n    files[name] = dump(name, fn())\n                             ^^^^\n  File \"/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py\", line 224, in scan_zama\n    res = rpc(\"eth_getLogs\", [{\"address\": tk[\"wrapper\"], \"topics\": [CONF_TRANSFER_TOPIC],\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py\", line 90, in rpc\n    if j.get(\"result\") is not None:\n       ^^^^^\nAttributeError: 'str' object has no attribute 'get'\n"
- },
- "finished_utc": "2026-12-11T20:13:45+00:00",
- "runner": "https://github.com/smolderar/confidential-evm-observer-check/actions/runs/48864768443",
+ "errors": {},
+ "finished_utc": "2026-12-11T20:29:58+00:00",
+ "runner": "https://github.com/smolderar/confidential-evm-observer-check/actions/runs/48867178770",
  "sha256": {
-  "oasis_sapphire.json": "1ea08b518332d31ffce969509f211b879218e6e36e59d44e7ae56052620303db",
+  "oasis_sapphire.json": "f2293d39c0b1e6015c87bab8385e9d7da55cd893ca1c4dae99dfd94d592cca91",
   "own_txs.json": "8f3f8c277bf32eeebb06f9f45502c2af38ee6d7138ef8eaf2d21ac14f3c552a9",
-  "rayls_enygma_public.json": "69edd793aca4ecfb24d783d427bb20325dd25a1f9ef3e5f1756a5ced40df669c"
+  "rayls_enygma_public.json": "69edd793aca4ecfb24d783d427bb20325dd25a1f9ef3e5f1756a5ced40df669c",
+  "zama_ethereum.json": "d30944f307eb52c59ab88294a29c3dd2f7e5479d4e94135b420b3a4b8ac84899"
  },
- "started_utc": "2026-12-11T20:03:42+00:00"
+ "started_utc": "2026-12-11T20:17:20+00:00"
 }
