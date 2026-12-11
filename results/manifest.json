@@ -1,0 +1,13 @@
+{
+ "errors": {
+  "zama_ethereum.json": "Traceback (most recent call last):\n  File \"/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py\", line 275, in main\n    files[name] = dump(name, fn())\n                             ^^^^\n  File \"/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py\", line 206, in scan_zama\n    res = rpc(\"eth_getLogs\", [{\"address\": tk[\"wrapper\"], \"topics\": [CONF_TRANSFER_TOPIC],\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py\", line 88, in rpc\n    raise RuntimeError(f\"RPC failed: {method} ({err})\")\nRuntimeError: RPC failed: eth_getLogs ({'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'})\n"
+ },
+ "finished_utc": "2026-12-11T19:59:01+00:00",
+ "runner": "https://github.com/smolderar/confidential-evm-observer-check/actions/runs/48862130583",
+ "sha256": {
+  "oasis_sapphire.json": "6077ac442a6cd344b9dd4d42b62ec65749a34ca24f7096780daa0f9e14cb3c6f",
+  "own_txs.json": "8f3f8c277bf32eeebb06f9f45502c2af38ee6d7138ef8eaf2d21ac14f3c552a9",
+  "rayls_enygma_public.json": "69edd793aca4ecfb24d783d427bb20325dd25a1f9ef3e5f1756a5ced40df669c"
+ },
+ "started_utc": "2026-12-11T19:48:54+00:00"
+}

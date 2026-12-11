@@ -1,0 +1,2415 @@
+[
+ {
+  "amount_usdr": "1.00",
+  "hash": "0xb58d470f2f0b4dd66d58c2d36e1fdacac7621a63c6d8ec534a58a9a4fe216af2",
+  "kind": "shield",
+  "tx": {
+   "block": 27980792,
+   "from": {
+    "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "is_contract": false,
+    "name": null
+   },
+   "gas_limit": "2912336",
+   "gas_used": "2387231",
+   "hash": "0xb58d470f2f0b4dd66d58c2d36e1fdacac7621a63c6d8ec534a58a9a4fe216af2",
+   "input_bytes": 6916,
+   "logs": [
+    {
+     "address_params": [
+      "0x0B5d2D03449DF2D00eBeFefe0b010C2fF02Fcb0A"
+     ],
+     "address_words": [
+      "0x0b5d2d03449df2d00ebefefe0b010c2ff02fcb0a",
+      "0x00000000000000000000003635c9adc5dea00000",
+      "0x00000000000000000000003bafb3479b5b01c2fa",
+      "0x000000000000000000000000000000006b1bbf30"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x6769A5A6f405861f4493ec8dFfedd13ad1a56f3A",
+      "is_contract": true,
+      "name": "SignedRlsRate"
+     },
+     "event": "PriceUsed",
+     "index": 0,
+     "topic0": "0xd3320c8ea6d3c2fa06ab8fa657c0ec5aab6c41a7d0e729d106c6b400fa20109b"
+    },
+    {
+     "address_params": [
+      "0x709c06a466F237708697D4933835e5236e04189E",
+      "0x62e5d40127799a24Cd90b5F91f40D0db86c1CE95"
+     ],
+     "address_words": [
+      "0x709c06a466f237708697d4933835e5236e04189e",
+      "0x62e5d40127799a24cd90b5f91f40d0db86c1ce95",
+      "0x0000000000000000000000000de0b6b3a7640000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x0000000000000000000000000000000000000400",
+      "is_contract": true,
+      "name": "USD Rayls"
+     },
+     "event": "Transfer",
+     "index": 1,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0x709c06a466F237708697D4933835e5236e04189E"
+     ],
+     "address_words": [
+      "0x709c06a466f237708697d4933835e5236e04189e"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x0000000000000000000000000000000000000400",
+      "is_contract": true,
+      "name": "USD Rayls"
+     },
+     "event": "AuthorizationUsed",
+     "index": 2,
+     "topic0": "0x98de503528ee59b575ef0c0a2576a82497bfc029a5685b209e9ec333479b10a5"
+    },
+    {
+     "address_params": [
+      "0x62e5d40127799a24Cd90b5F91f40D0db86c1CE95",
+      "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2"
+     ],
+     "address_words": [
+      "0x62e5d40127799a24cd90b5f91f40d0db86c1ce95",
+      "0x9c5ad5e5ea5b5910e7fd1e1cc7b70ce0e4bf06c2",
+      "0x0000000000000000000000000de0b6b3a7640000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x0000000000000000000000000000000000000400",
+      "is_contract": true,
+      "name": "USD Rayls"
+     },
+     "event": "Transfer",
+     "index": 3,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000002"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+      "is_contract": true,
+      "name": "SharedVaultProxy"
+     },
+     "event": "Commitment",
+     "index": 4,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000002",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+      "is_contract": true,
+      "name": "SharedVaultProxy"
+     },
+     "event": "EncryptedNote",
+     "index": 5,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [
+      "0x709c06a466F237708697D4933835e5236e04189E",
+      "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+     ],
+     "address_words": [
+      "0x709c06a466f237708697d4933835e5236e04189e",
+      "0x71af09966cbed4434cca97c40fa38b8083548b95",
+      "0x0000000000000000000000000008e1bc9bf04000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x0000000000000000000000000000000000000400",
+      "is_contract": true,
+      "name": "USD Rayls"
+     },
+     "event": "Transfer",
+     "index": 6,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0x709c06a466F237708697D4933835e5236e04189E"
+     ],
+     "address_words": [
+      "0x709c06a466f237708697d4933835e5236e04189e"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x0000000000000000000000000000000000000400",
+      "is_contract": true,
+      "name": "USD Rayls"
+     },
+     "event": "AuthorizationUsed",
+     "index": 7,
+     "topic0": "0x98de503528ee59b575ef0c0a2576a82497bfc029a5685b209e9ec333479b10a5"
+    },
+    {
+     "address_params": [
+      "0x709c06a466F237708697D4933835e5236e04189E",
+      "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+      "0x57029f958917C80Db8cce0ab02d380fE9778B6c3"
+     ],
+     "address_words": [
+      "0x709c06a466f237708697d4933835e5236e04189e",
+      "0x9c5ad5e5ea5b5910e7fd1e1cc7b70ce0e4bf06c2",
+      "0x57029f958917c80db8cce0ab02d380fe9778b6c3"
+     ],
+     "data_bytes": 64,
+     "emitter": {
+      "hash": "0xEb3AA5e1E20E29c73148909D8582A41A32D68046",
+      "is_contract": true,
+      "name": "RlsGasForwarder"
+     },
+     "event": "Relayed",
+     "index": 8,
+     "topic0": "0x0684ec99c5a024d68812ca8b1a1fc50eb479a6b72828732541183a0a28be4a41"
+    },
+    {
+     "address_params": [
+      "0x709c06a466F237708697D4933835e5236e04189E",
+      "0x0000000000000000000000000000000000000400"
+     ],
+     "address_words": [
+      "0x709c06a466f237708697d4933835e5236e04189e",
+      "0x0000000000000000000000000000000000000400",
+      "0x0000000000000000000000000008e1bc9bf04000"
+     ],
+     "data_bytes": 128,
+     "emitter": {
+      "hash": "0xEb3AA5e1E20E29c73148909D8582A41A32D68046",
+      "is_contract": true,
+      "name": "RlsGasForwarder"
+     },
+     "event": "FeesPaid",
+     "index": 9,
+     "topic0": "0x9ccdf91d8774c3271f0b72ec161ce4a371301e1a8d59ba503589e64edce970a4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Nullifier",
+     "index": 10,
+     "topic0": "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 11,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 12,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 13,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 14,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [
+      "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+     ],
+     "address_words": [
+      "0xa5f0c684eb49866a9f62f901cd85f98a19da0ac8",
+      "0x71af09966cbed4434cca97c40fa38b8083548b95",
+      "0x00000000000000000000000117c6b5300fe00000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+      "is_contract": true,
+      "name": "ERC1967Proxy"
+     },
+     "event": "Transfer",
+     "index": 15,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA"
+     ],
+     "address_words": [
+      "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+      "0x00000000000000000000000860f36d1b24600000",
+      "0x000000000000000000000007492cb7eb14800000",
+      "0x00000000000000000000000117c6b5300fe00000"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+      "is_contract": true,
+      "name": "EnygmaRelay"
+     },
+     "event": "FeeSettled",
+     "index": 16,
+     "topic0": "0xbac534ed273a49035167614a22829758f52abba786d3ee3f6fd577323da5ed7b"
+    }
+   ],
+   "method": "relay",
+   "status": "ok",
+   "timestamp": "2026-12-11T09:15:58.000000Z",
+   "to": {
+    "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+    "is_contract": true,
+    "name": "EnygmaRelay"
+   },
+   "token_transfers": [
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0x709c06a466F237708697D4933835e5236e04189E",
+      "is_contract": false,
+      "name": null
+     },
+     "symbol": "USDr",
+     "to": {
+      "hash": "0x62e5d40127799a24Cd90b5F91f40D0db86c1CE95",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x0000000000000000000000000000000000000400",
+     "value": "1000000000000000000"
+    },
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0x62e5d40127799a24Cd90b5F91f40D0db86c1CE95",
+      "is_contract": false,
+      "name": null
+     },
+     "symbol": "USDr",
+     "to": {
+      "hash": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+      "is_contract": true,
+      "name": "SharedVaultProxy"
+     },
+     "token": "0x0000000000000000000000000000000000000400",
+     "value": "1000000000000000000"
+    },
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0x709c06a466F237708697D4933835e5236e04189E",
+      "is_contract": false,
+      "name": null
+     },
+     "symbol": "USDr",
+     "to": {
+      "hash": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x0000000000000000000000000000000000000400",
+     "value": "2500000000000000"
+    },
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "is_contract": false,
+      "name": null
+     },
+     "symbol": "RLS",
+     "to": {
+      "hash": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "value": "20160000000000000000"
+    }
+   ]
+  }
+ },
+ {
+  "amount_usdr": "0.12",
+  "hash": "0x58a602cfe9375be1846b09c389087b15758781162584371164f8d170333f885d",
+  "kind": "private",
+  "tx": {
+   "block": 27981389,
+   "from": {
+    "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "is_contract": false,
+    "name": null
+   },
+   "gas_limit": "3232199",
+   "gas_used": "2651685",
+   "hash": "0x58a602cfe9375be1846b09c389087b15758781162584371164f8d170333f885d",
+   "input_bytes": 7812,
+   "logs": [
+    {
+     "address_params": [
+      "0x0B5d2D03449DF2D00eBeFefe0b010C2fF02Fcb0A"
+     ],
+     "address_words": [
+      "0x0b5d2d03449df2d00ebefefe0b010c2ff02fcb0a",
+      "0x00000000000000000000003635c9adc5dea00000",
+      "0x00000000000000000000003bafb3479b5b01c2fa",
+      "0x000000000000000000000000000000006b1bc05c"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x6769A5A6f405861f4493ec8dFfedd13ad1a56f3A",
+      "is_contract": true,
+      "name": "SignedRlsRate"
+     },
+     "event": "PriceUsed",
+     "index": 0,
+     "topic0": "0xd3320c8ea6d3c2fa06ab8fa657c0ec5aab6c41a7d0e729d106c6b400fa20109b"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Nullifier",
+     "index": 1,
+     "topic0": "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 2,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 3,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 4,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 5,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Nullifier",
+     "index": 6,
+     "topic0": "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 7,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 8,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 9,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 10,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [
+      "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+     ],
+     "address_words": [
+      "0xa5f0c684eb49866a9f62f901cd85f98a19da0ac8",
+      "0x71af09966cbed4434cca97c40fa38b8083548b95",
+      "0x00000000000000000000000121c4a95f7e280000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+      "is_contract": true,
+      "name": "ERC1967Proxy"
+     },
+     "event": "Transfer",
+     "index": 11,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA"
+     ],
+     "address_words": [
+      "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+      "0x000000000000000000000008ad8e67dc1c880000",
+      "0x0000000000000000000000078bc9be7c9e600000",
+      "0x00000000000000000000000121c4a95f7e280000"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+      "is_contract": true,
+      "name": "EnygmaRelay"
+     },
+     "event": "FeeSettled",
+     "index": 12,
+     "topic0": "0xbac534ed273a49035167614a22829758f52abba786d3ee3f6fd577323da5ed7b"
+    }
+   ],
+   "method": "relay",
+   "status": "ok",
+   "timestamp": "2026-12-11T09:21:26.000000Z",
+   "to": {
+    "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+    "is_contract": true,
+    "name": "EnygmaRelay"
+   },
+   "token_transfers": [
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "is_contract": false,
+      "name": null
+     },
+     "symbol": "RLS",
+     "to": {
+      "hash": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "value": "20880000000000000000"
+    }
+   ]
+  }
+ },
+ {
+  "amount_usdr": "0.07",
+  "hash": "0xdfd7232f19aeb173ffe3dfa999f0b112a4e7fbcfc4406194ff8ba6af341d1790",
+  "kind": "unshield",
+  "tx": {
+   "block": 28037618,
+   "from": {
+    "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "is_contract": false,
+    "name": null
+   },
+   "gas_limit": "3122957",
+   "gas_used": "2561367",
+   "hash": "0xdfd7232f19aeb173ffe3dfa999f0b112a4e7fbcfc4406194ff8ba6af341d1790",
+   "input_bytes": 6148,
+   "logs": [
+    {
+     "address_params": [
+      "0x0B5d2D03449DF2D00eBeFefe0b010C2fF02Fcb0A"
+     ],
+     "address_words": [
+      "0x0b5d2d03449df2d00ebefefe0b010c2ff02fcb0a",
+      "0x00000000000000000000003635c9adc5dea00000",
+      "0x00000000000000000000003972cf8be89590ed64",
+      "0x000000000000000000000000000000006b1c38b3"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x6769A5A6f405861f4493ec8dFfedd13ad1a56f3A",
+      "is_contract": true,
+      "name": "SignedRlsRate"
+     },
+     "event": "PriceUsed",
+     "index": 0,
+     "topic0": "0xd3320c8ea6d3c2fa06ab8fa657c0ec5aab6c41a7d0e729d106c6b400fa20109b"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Nullifier",
+     "index": 1,
+     "topic0": "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 2,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [
+      "0x9FC05c427c7359331b5E4F5C4dFDA302c91963e8"
+     ],
+     "address_words": [
+      "0x9fc05c427c7359331b5e4f5c4dfda302c91963e8",
+      "0x00000000000000000000000000f8b0a10e470000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "PartialWithdrawal",
+     "index": 3,
+     "topic0": "0xa96e2506faef44a4c72b6ef256b777774d2e569a022e8dc4e8fad0f71e39484f"
+    },
+    {
+     "address_params": [
+      "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "0x9FC05c427c7359331b5E4F5C4dFDA302c91963e8"
+     ],
+     "address_words": [
+      "0x1edb224cf8637f92efadaf47ef9e70c044d75584",
+      "0x9fc05c427c7359331b5e4f5c4dfda302c91963e8",
+      "0x00000000000000000000000000f8b0a10e470000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x0000000000000000000000000000000000000400",
+      "is_contract": true,
+      "name": "USD Rayls"
+     },
+     "event": "Transfer",
+     "index": 4,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0x9FC05c427c7359331b5E4F5C4dFDA302c91963e8",
+      "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+     ],
+     "address_words": [
+      "0x9fc05c427c7359331b5e4f5c4dfda302c91963e8",
+      "0x71af09966cbed4434cca97c40fa38b8083548b95",
+      "0x00000000000000000000000000009f295cd5f000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x0000000000000000000000000000000000000400",
+      "is_contract": true,
+      "name": "USD Rayls"
+     },
+     "event": "Transfer",
+     "index": 5,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0x9FC05c427c7359331b5E4F5C4dFDA302c91963e8"
+     ],
+     "address_words": [
+      "0x9fc05c427c7359331b5e4f5c4dfda302c91963e8"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x0000000000000000000000000000000000000400",
+      "is_contract": true,
+      "name": "USD Rayls"
+     },
+     "event": "AuthorizationUsed",
+     "index": 6,
+     "topic0": "0x98de503528ee59b575ef0c0a2576a82497bfc029a5685b209e9ec333479b10a5"
+    },
+    {
+     "address_params": [
+      "0x9FC05c427c7359331b5E4F5C4dFDA302c91963e8",
+      "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "0x57029f958917C80Db8cce0ab02d380fE9778B6c3"
+     ],
+     "address_words": [
+      "0x9fc05c427c7359331b5e4f5c4dfda302c91963e8",
+      "0x1edb224cf8637f92efadaf47ef9e70c044d75584",
+      "0x57029f958917c80db8cce0ab02d380fe9778b6c3"
+     ],
+     "data_bytes": 64,
+     "emitter": {
+      "hash": "0xEb3AA5e1E20E29c73148909D8582A41A32D68046",
+      "is_contract": true,
+      "name": "RlsGasForwarder"
+     },
+     "event": "Relayed",
+     "index": 7,
+     "topic0": "0x0684ec99c5a024d68812ca8b1a1fc50eb479a6b72828732541183a0a28be4a41"
+    },
+    {
+     "address_params": [
+      "0x9FC05c427c7359331b5E4F5C4dFDA302c91963e8",
+      "0x0000000000000000000000000000000000000400"
+     ],
+     "address_words": [
+      "0x9fc05c427c7359331b5e4f5c4dfda302c91963e8",
+      "0x0000000000000000000000000000000000000400",
+      "0x00000000000000000000000000009f295cd5f000"
+     ],
+     "data_bytes": 128,
+     "emitter": {
+      "hash": "0xEb3AA5e1E20E29c73148909D8582A41A32D68046",
+      "is_contract": true,
+      "name": "RlsGasForwarder"
+     },
+     "event": "FeesPaid",
+     "index": 8,
+     "topic0": "0x9ccdf91d8774c3271f0b72ec161ce4a371301e1a8d59ba503589e64edce970a4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Nullifier",
+     "index": 9,
+     "topic0": "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 10,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 11,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 12,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 13,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [
+      "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+     ],
+     "address_words": [
+      "0xa5f0c684eb49866a9f62f901cd85f98a19da0ac8",
+      "0x71af09966cbed4434cca97c40fa38b8083548b95",
+      "0x0000000000000000000000013fbe85edc9000000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+      "is_contract": true,
+      "name": "ERC1967Proxy"
+     },
+     "event": "Transfer",
+     "index": 14,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA"
+     ],
+     "address_words": [
+      "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+      "0x000000000000000000000009935f581f05000000",
+      "0x00000000000000000000000853a0d2313c000000",
+      "0x0000000000000000000000013fbe85edc9000000"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+      "is_contract": true,
+      "name": "EnygmaRelay"
+     },
+     "event": "FeeSettled",
+     "index": 15,
+     "topic0": "0xbac534ed273a49035167614a22829758f52abba786d3ee3f6fd577323da5ed7b"
+    }
+   ],
+   "method": "relay",
+   "status": "ok",
+   "timestamp": "2026-12-11T17:54:30.000000Z",
+   "to": {
+    "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+    "is_contract": true,
+    "name": "EnygmaRelay"
+   },
+   "token_transfers": [
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "symbol": "USDr",
+     "to": {
+      "hash": "0x9FC05c427c7359331b5E4F5C4dFDA302c91963e8",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x0000000000000000000000000000000000000400",
+     "value": "70000000000000000"
+    },
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0x9FC05c427c7359331b5E4F5C4dFDA302c91963e8",
+      "is_contract": false,
+      "name": null
+     },
+     "symbol": "USDr",
+     "to": {
+      "hash": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x0000000000000000000000000000000000000400",
+     "value": "175000000000000"
+    },
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "is_contract": false,
+      "name": null
+     },
+     "symbol": "RLS",
+     "to": {
+      "hash": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "value": "23040000000000000000"
+    }
+   ]
+  }
+ },
+ {
+  "amount_usdr": "0.01",
+  "hash": "0x3d6eb5cb898ece5533229115e64c8a06635531c103d61c8e792a4361d9163795",
+  "kind": "private",
+  "tx": {
+   "block": 28040497,
+   "from": {
+    "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "is_contract": false,
+    "name": null
+   },
+   "gas_limit": "3065730",
+   "gas_used": "2514054",
+   "hash": "0x3d6eb5cb898ece5533229115e64c8a06635531c103d61c8e792a4361d9163795",
+   "input_bytes": 7812,
+   "logs": [
+    {
+     "address_params": [
+      "0x0B5d2D03449DF2D00eBeFefe0b010C2fF02Fcb0A"
+     ],
+     "address_words": [
+      "0x0b5d2d03449df2d00ebefefe0b010c2ff02fcb0a",
+      "0x00000000000000000000003635c9adc5dea00000",
+      "0x00000000000000000000003a172ecd4e0d9d4c43",
+      "0x000000000000000000000000000000006b1c3ecd"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x6769A5A6f405861f4493ec8dFfedd13ad1a56f3A",
+      "is_contract": true,
+      "name": "SignedRlsRate"
+     },
+     "event": "PriceUsed",
+     "index": 0,
+     "topic0": "0xd3320c8ea6d3c2fa06ab8fa657c0ec5aab6c41a7d0e729d106c6b400fa20109b"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Nullifier",
+     "index": 1,
+     "topic0": "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 2,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 3,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 4,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 5,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Nullifier",
+     "index": 6,
+     "topic0": "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 7,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 8,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 9,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 10,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [
+      "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+     ],
+     "address_words": [
+      "0xa5f0c684eb49866a9f62f901cd85f98a19da0ac8",
+      "0x71af09966cbed4434cca97c40fa38b8083548b95",
+      "0x00000000000000000000000121c4a95f7e280000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+      "is_contract": true,
+      "name": "ERC1967Proxy"
+     },
+     "event": "Transfer",
+     "index": 11,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA"
+     ],
+     "address_words": [
+      "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+      "0x000000000000000000000008ad8e67dc1c880000",
+      "0x0000000000000000000000078bc9be7c9e600000",
+      "0x00000000000000000000000121c4a95f7e280000"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+      "is_contract": true,
+      "name": "EnygmaRelay"
+     },
+     "event": "FeeSettled",
+     "index": 12,
+     "topic0": "0xbac534ed273a49035167614a22829758f52abba786d3ee3f6fd577323da5ed7b"
+    }
+   ],
+   "method": "relay",
+   "status": "ok",
+   "timestamp": "2026-12-11T18:20:43.000000Z",
+   "to": {
+    "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+    "is_contract": true,
+    "name": "EnygmaRelay"
+   },
+   "token_transfers": [
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "is_contract": false,
+      "name": null
+     },
+     "symbol": "RLS",
+     "to": {
+      "hash": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "value": "20880000000000000000"
+    }
+   ]
+  }
+ },
+ {
+  "amount_usdr": "1.00",
+  "hash": "0xdd3434e4f51a3ed7d967e81e93203bb4d0712aa462754d925f880bd33c68d2ec",
+  "kind": "private",
+  "tx": {
+   "block": 28040781,
+   "from": {
+    "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "is_contract": false,
+    "name": null
+   },
+   "gas_limit": "3020676",
+   "gas_used": "2476804",
+   "hash": "0xdd3434e4f51a3ed7d967e81e93203bb4d0712aa462754d925f880bd33c68d2ec",
+   "input_bytes": 7812,
+   "logs": [
+    {
+     "address_params": [
+      "0x0B5d2D03449DF2D00eBeFefe0b010C2fF02Fcb0A"
+     ],
+     "address_words": [
+      "0x0b5d2d03449df2d00ebefefe0b010c2ff02fcb0a",
+      "0x00000000000000000000003635c9adc5dea00000",
+      "0x00000000000000000000003a172ecd4e0d9d4c43",
+      "0x000000000000000000000000000000006b1c3f95"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x6769A5A6f405861f4493ec8dFfedd13ad1a56f3A",
+      "is_contract": true,
+      "name": "SignedRlsRate"
+     },
+     "event": "PriceUsed",
+     "index": 0,
+     "topic0": "0xd3320c8ea6d3c2fa06ab8fa657c0ec5aab6c41a7d0e729d106c6b400fa20109b"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Nullifier",
+     "index": 1,
+     "topic0": "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 2,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 3,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 4,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 5,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Nullifier",
+     "index": 6,
+     "topic0": "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 7,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 8,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 9,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 10,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [
+      "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+     ],
+     "address_words": [
+      "0xa5f0c684eb49866a9f62f901cd85f98a19da0ac8",
+      "0x71af09966cbed4434cca97c40fa38b8083548b95",
+      "0x00000000000000000000000121c4a95f7e280000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+      "is_contract": true,
+      "name": "ERC1967Proxy"
+     },
+     "event": "Transfer",
+     "index": 11,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA"
+     ],
+     "address_words": [
+      "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+      "0x000000000000000000000008ad8e67dc1c880000",
+      "0x0000000000000000000000078bc9be7c9e600000",
+      "0x00000000000000000000000121c4a95f7e280000"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+      "is_contract": true,
+      "name": "EnygmaRelay"
+     },
+     "event": "FeeSettled",
+     "index": 12,
+     "topic0": "0xbac534ed273a49035167614a22829758f52abba786d3ee3f6fd577323da5ed7b"
+    }
+   ],
+   "method": "relay",
+   "status": "ok",
+   "timestamp": "2026-12-11T18:23:19.000000Z",
+   "to": {
+    "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+    "is_contract": true,
+    "name": "EnygmaRelay"
+   },
+   "token_transfers": [
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "is_contract": false,
+      "name": null
+     },
+     "symbol": "RLS",
+     "to": {
+      "hash": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "value": "20880000000000000000"
+    }
+   ]
+  }
+ },
+ {
+  "amount_usdr": "2.50",
+  "hash": "0xd018a1d84fd56f6d93dd4bcfed3097f8970b6bd86a975188aa59432b6f226480",
+  "kind": "private",
+  "tx": {
+   "block": 28041063,
+   "from": {
+    "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "is_contract": false,
+    "name": null
+   },
+   "gas_limit": "3097307",
+   "gas_used": "2540161",
+   "hash": "0xd018a1d84fd56f6d93dd4bcfed3097f8970b6bd86a975188aa59432b6f226480",
+   "input_bytes": 7812,
+   "logs": [
+    {
+     "address_params": [
+      "0x0B5d2D03449DF2D00eBeFefe0b010C2fF02Fcb0A"
+     ],
+     "address_words": [
+      "0x0b5d2d03449df2d00ebefefe0b010c2ff02fcb0a",
+      "0x00000000000000000000003635c9adc5dea00000",
+      "0x00000000000000000000003a172ecd4e0d9d4c43",
+      "0x000000000000000000000000000000006b1c4018"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x6769A5A6f405861f4493ec8dFfedd13ad1a56f3A",
+      "is_contract": true,
+      "name": "SignedRlsRate"
+     },
+     "event": "PriceUsed",
+     "index": 0,
+     "topic0": "0xd3320c8ea6d3c2fa06ab8fa657c0ec5aab6c41a7d0e729d106c6b400fa20109b"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Nullifier",
+     "index": 1,
+     "topic0": "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 2,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 3,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 4,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 5,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Nullifier",
+     "index": 6,
+     "topic0": "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 7,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 8,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 9,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 10,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [
+      "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+     ],
+     "address_words": [
+      "0xa5f0c684eb49866a9f62f901cd85f98a19da0ac8",
+      "0x71af09966cbed4434cca97c40fa38b8083548b95",
+      "0x00000000000000000000000121c4a95f7e280000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+      "is_contract": true,
+      "name": "ERC1967Proxy"
+     },
+     "event": "Transfer",
+     "index": 11,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA"
+     ],
+     "address_words": [
+      "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+      "0x000000000000000000000008ad8e67dc1c880000",
+      "0x0000000000000000000000078bc9be7c9e600000",
+      "0x00000000000000000000000121c4a95f7e280000"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+      "is_contract": true,
+      "name": "EnygmaRelay"
+     },
+     "event": "FeeSettled",
+     "index": 12,
+     "topic0": "0xbac534ed273a49035167614a22829758f52abba786d3ee3f6fd577323da5ed7b"
+    }
+   ],
+   "method": "relay",
+   "status": "ok",
+   "timestamp": "2026-12-11T18:25:53.000000Z",
+   "to": {
+    "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+    "is_contract": true,
+    "name": "EnygmaRelay"
+   },
+   "token_transfers": [
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "is_contract": false,
+      "name": null
+     },
+     "symbol": "RLS",
+     "to": {
+      "hash": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "value": "20880000000000000000"
+    }
+   ]
+  }
+ },
+ {
+  "amount_usdr": "0.12",
+  "hash": "0xc539981ae12e3db97c3f277b8bd1d8580b7fdc0682217b00cbd43642571d87ac",
+  "kind": "private",
+  "tx": {
+   "block": 28041492,
+   "from": {
+    "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "is_contract": false,
+    "name": null
+   },
+   "gas_limit": "3020720",
+   "gas_used": "2476840",
+   "hash": "0xc539981ae12e3db97c3f277b8bd1d8580b7fdc0682217b00cbd43642571d87ac",
+   "input_bytes": 7812,
+   "logs": [
+    {
+     "address_params": [
+      "0x0B5d2D03449DF2D00eBeFefe0b010C2fF02Fcb0A"
+     ],
+     "address_words": [
+      "0x0b5d2d03449df2d00ebefefe0b010c2ff02fcb0a",
+      "0x00000000000000000000003635c9adc5dea00000",
+      "0x00000000000000000000003a172ecd4e0d9d4c43",
+      "0x000000000000000000000000000000006b1c4105"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x6769A5A6f405861f4493ec8dFfedd13ad1a56f3A",
+      "is_contract": true,
+      "name": "SignedRlsRate"
+     },
+     "event": "PriceUsed",
+     "index": 0,
+     "topic0": "0xd3320c8ea6d3c2fa06ab8fa657c0ec5aab6c41a7d0e729d106c6b400fa20109b"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Nullifier",
+     "index": 1,
+     "topic0": "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 2,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 3,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 4,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x1Edb224cf8637F92efaDAF47Ef9e70C044D75584",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 5,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Nullifier",
+     "index": 6,
+     "topic0": "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 7,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "Commitment",
+     "index": 8,
+     "topic0": "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 9,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [],
+     "address_words": [
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000000000000000000040",
+      "0x00000000000000000000000000000000000004a0",
+      "0x0000000000000000000000000000000000000440",
+      "0x000000000000000000000000000000000000006c"
+     ],
+     "data_bytes": 1344,
+     "emitter": {
+      "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+      "is_contract": true,
+      "name": "Erc20CoinVault"
+     },
+     "event": "EncryptedNote",
+     "index": 10,
+     "topic0": "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2"
+    },
+    {
+     "address_params": [
+      "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+     ],
+     "address_words": [
+      "0xa5f0c684eb49866a9f62f901cd85f98a19da0ac8",
+      "0x71af09966cbed4434cca97c40fa38b8083548b95",
+      "0x00000000000000000000000121c4a95f7e280000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+      "is_contract": true,
+      "name": "ERC1967Proxy"
+     },
+     "event": "Transfer",
+     "index": 11,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA"
+     ],
+     "address_words": [
+      "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea",
+      "0x000000000000000000000008ad8e67dc1c880000",
+      "0x0000000000000000000000078bc9be7c9e600000",
+      "0x00000000000000000000000121c4a95f7e280000"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+      "is_contract": true,
+      "name": "EnygmaRelay"
+     },
+     "event": "FeeSettled",
+     "index": 12,
+     "topic0": "0xbac534ed273a49035167614a22829758f52abba786d3ee3f6fd577323da5ed7b"
+    }
+   ],
+   "method": "relay",
+   "status": "ok",
+   "timestamp": "2026-12-11T18:29:48.000000Z",
+   "to": {
+    "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+    "is_contract": true,
+    "name": "EnygmaRelay"
+   },
+   "token_transfers": [
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "is_contract": false,
+      "name": null
+     },
+     "symbol": "RLS",
+     "to": {
+      "hash": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "value": "20880000000000000000"
+    }
+   ]
+  }
+ },
+ {
+  "amount_usdr": "0.05",
+  "hash": "0xb40cc27ed38f19e9ee5c9e460fa9be43a943b88457ce17c7f8752d6c1214161a",
+  "kind": "public",
+  "tx": {
+   "block": 28046610,
+   "from": {
+    "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+    "is_contract": false,
+    "name": null
+   },
+   "gas_limit": "264570",
+   "gas_used": "221094",
+   "hash": "0xb40cc27ed38f19e9ee5c9e460fa9be43a943b88457ce17c7f8752d6c1214161a",
+   "input_bytes": 1252,
+   "logs": [
+    {
+     "address_params": [
+      "0x0B5d2D03449DF2D00eBeFefe0b010C2fF02Fcb0A"
+     ],
+     "address_words": [
+      "0x0b5d2d03449df2d00ebefefe0b010c2ff02fcb0a",
+      "0x00000000000000000000003635c9adc5dea00000",
+      "0x00000000000000000000003a172ecd4e0d9d4c43",
+      "0x000000000000000000000000000000006b1c4bda"
+     ],
+     "data_bytes": 96,
+     "emitter": {
+      "hash": "0x6769A5A6f405861f4493ec8dFfedd13ad1a56f3A",
+      "is_contract": true,
+      "name": "SignedRlsRate"
+     },
+     "event": "PriceUsed",
+     "index": 0,
+     "topic0": "0xd3320c8ea6d3c2fa06ab8fa657c0ec5aab6c41a7d0e729d106c6b400fa20109b"
+    },
+    {
+     "address_params": [
+      "0x709c06a466F237708697D4933835e5236e04189E",
+      "0xEb3AA5e1E20E29c73148909D8582A41A32D68046"
+     ],
+     "address_words": [
+      "0x709c06a466f237708697d4933835e5236e04189e",
+      "0xeb3aa5e1e20e29c73148909d8582a41a32d68046",
+      "0x0000000000000000000000010c1e6da3648c0000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+      "is_contract": true,
+      "name": "ERC1967Proxy"
+     },
+     "event": "Approval",
+     "index": 1,
+     "topic0": "0x8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925"
+    },
+    {
+     "address_params": [
+      "0x709c06a466F237708697D4933835e5236e04189E",
+      "0xEb3AA5e1E20E29c73148909D8582A41A32D68046"
+     ],
+     "address_words": [
+      "0x709c06a466f237708697d4933835e5236e04189e",
+      "0xeb3aa5e1e20e29c73148909d8582a41a32d68046",
+      "0x0000000000000000000000010c1e6da3648c0000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+      "is_contract": true,
+      "name": "ERC1967Proxy"
+     },
+     "event": "Transfer",
+     "index": 2,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0x709c06a466F237708697D4933835e5236e04189E",
+      "0x9FC05c427c7359331b5E4F5C4dFDA302c91963e8"
+     ],
+     "address_words": [
+      "0x709c06a466f237708697d4933835e5236e04189e",
+      "0x9fc05c427c7359331b5e4f5c4dfda302c91963e8",
+      "0x00000000000000000000000000b1a2bc2ec50000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x0000000000000000000000000000000000000400",
+      "is_contract": true,
+      "name": "USD Rayls"
+     },
+     "event": "Transfer",
+     "index": 3,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0x709c06a466F237708697D4933835e5236e04189E"
+     ],
+     "address_words": [
+      "0x709c06a466f237708697d4933835e5236e04189e"
+     ],
+     "data_bytes": 0,
+     "emitter": {
+      "hash": "0x0000000000000000000000000000000000000400",
+      "is_contract": true,
+      "name": "USD Rayls"
+     },
+     "event": "AuthorizationUsed",
+     "index": 4,
+     "topic0": "0x98de503528ee59b575ef0c0a2576a82497bfc029a5685b209e9ec333479b10a5"
+    },
+    {
+     "address_params": [
+      "0x0000000000000000000000000000000000000400",
+      "0x709c06a466F237708697D4933835e5236e04189E",
+      "0x9FC05c427c7359331b5E4F5C4dFDA302c91963e8"
+     ],
+     "address_words": [
+      "0x0000000000000000000000000000000000000400",
+      "0x709c06a466f237708697d4933835e5236e04189e",
+      "0x9fc05c427c7359331b5e4f5c4dfda302c91963e8",
+      "0x00000000000000000000000000b1a2bc2ec50000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x2F91e71ea5636E96F7b78807BEb3135A82eB690c",
+      "is_contract": true,
+      "name": "PublicSender"
+     },
+     "event": "Sent",
+     "index": 5,
+     "topic0": "0xe9baa9cd6123e3a8e3c7eb87abf18c81b426473f4530382eec740fd0f0b5be7c"
+    },
+    {
+     "address_params": [
+      "0xEb3AA5e1E20E29c73148909D8582A41A32D68046",
+      "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8"
+     ],
+     "address_words": [
+      "0xeb3aa5e1e20e29c73148909d8582a41a32d68046",
+      "0xa5f0c684eb49866a9f62f901cd85f98a19da0ac8",
+      "0x0000000000000000000000008a53f8d664de0000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+      "is_contract": true,
+      "name": "ERC1967Proxy"
+     },
+     "event": "Transfer",
+     "index": 6,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0xEb3AA5e1E20E29c73148909D8582A41A32D68046",
+      "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+     ],
+     "address_words": [
+      "0xeb3aa5e1e20e29c73148909d8582a41a32d68046",
+      "0x71af09966cbed4434cca97c40fa38b8083548b95",
+      "0x00000000000000000000000014bfcbb9c2548000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+      "is_contract": true,
+      "name": "ERC1967Proxy"
+     },
+     "event": "Transfer",
+     "index": 7,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0xEb3AA5e1E20E29c73148909D8582A41A32D68046",
+      "0x709c06a466F237708697D4933835e5236e04189E"
+     ],
+     "address_words": [
+      "0xeb3aa5e1e20e29c73148909d8582a41a32d68046",
+      "0x709c06a466f237708697d4933835e5236e04189e",
+      "0x0000000000000000000000006d0aa9133d598000"
+     ],
+     "data_bytes": 32,
+     "emitter": {
+      "hash": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+      "is_contract": true,
+      "name": "ERC1967Proxy"
+     },
+     "event": "Transfer",
+     "index": 8,
+     "topic0": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+    },
+    {
+     "address_params": [
+      "0x709c06a466F237708697D4933835e5236e04189E",
+      "0x2F91e71ea5636E96F7b78807BEb3135A82eB690c",
+      "0x57029f958917C80Db8cce0ab02d380fE9778B6c3"
+     ],
+     "address_words": [
+      "0x709c06a466f237708697d4933835e5236e04189e",
+      "0x2f91e71ea5636e96f7b78807beb3135a82eb690c",
+      "0x57029f958917c80db8cce0ab02d380fe9778b6c3",
+      "0x0000000000000000000000000000000000000001",
+      "0x0000000000000000000000009f13c49027328000"
+     ],
+     "data_bytes": 64,
+     "emitter": {
+      "hash": "0xEb3AA5e1E20E29c73148909D8582A41A32D68046",
+      "is_contract": true,
+      "name": "RlsGasForwarder"
+     },
+     "event": "Relayed",
+     "index": 9,
+     "topic0": "0x0684ec99c5a024d68812ca8b1a1fc50eb479a6b72828732541183a0a28be4a41"
+    },
+    {
+     "address_params": [
+      "0x709c06a466F237708697D4933835e5236e04189E",
+      "0x0000000000000000000000000000000000000000"
+     ],
+     "address_words": [
+      "0x709c06a466f237708697d4933835e5236e04189e",
+      "0x0000000000000000000000008a53f8d664de0000",
+      "0x00000000000000000000000014bfcbb9c2548000"
+     ],
+     "data_bytes": 128,
+     "emitter": {
+      "hash": "0xEb3AA5e1E20E29c73148909D8582A41A32D68046",
+      "is_contract": true,
+      "name": "RlsGasForwarder"
+     },
+     "event": "FeesPaid",
+     "index": 10,
+     "topic0": "0x9ccdf91d8774c3271f0b72ec161ce4a371301e1a8d59ba503589e64edce970a4"
+    }
+   ],
+   "method": "forward",
+   "status": "ok",
+   "timestamp": "2026-12-11T19:16:25.000000Z",
+   "to": {
+    "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+    "is_contract": true,
+    "name": "EnygmaRelay"
+   },
+   "token_transfers": [
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0x709c06a466F237708697D4933835e5236e04189E",
+      "is_contract": false,
+      "name": null
+     },
+     "symbol": "RLS",
+     "to": {
+      "hash": "0xEb3AA5e1E20E29c73148909D8582A41A32D68046",
+      "is_contract": true,
+      "name": "RlsGasForwarder"
+     },
+     "token": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "value": "19320000000000000000"
+    },
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0x709c06a466F237708697D4933835e5236e04189E",
+      "is_contract": false,
+      "name": null
+     },
+     "symbol": "USDr",
+     "to": {
+      "hash": "0x9FC05c427c7359331b5E4F5C4dFDA302c91963e8",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x0000000000000000000000000000000000000400",
+     "value": "50000000000000000"
+    },
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0xEb3AA5e1E20E29c73148909D8582A41A32D68046",
+      "is_contract": true,
+      "name": "RlsGasForwarder"
+     },
+     "symbol": "RLS",
+     "to": {
+      "hash": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "value": "9967584000000000000"
+    },
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0xEb3AA5e1E20E29c73148909D8582A41A32D68046",
+      "is_contract": true,
+      "name": "RlsGasForwarder"
+     },
+     "symbol": "RLS",
+     "to": {
+      "hash": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "value": "1495137600000000000"
+    },
+    {
+     "decimals": "18",
+     "from": {
+      "hash": "0xEb3AA5e1E20E29c73148909D8582A41A32D68046",
+      "is_contract": true,
+      "name": "RlsGasForwarder"
+     },
+     "symbol": "RLS",
+     "to": {
+      "hash": "0x709c06a466F237708697D4933835e5236e04189E",
+      "is_contract": false,
+      "name": null
+     },
+     "token": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "value": "7857278400000000000"
+    }
+   ]
+  }
+ }
+]
