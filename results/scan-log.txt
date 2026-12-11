@@ -1,31 +1,32 @@
-19:49:01 Zama: eth_getLogs
-19:50:19 ERROR in zama_ethereum.json: Traceback (most recent call last):
-  File "/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py", line 275, in main
+20:03:49 Sapphire: Nexus transactions
+20:04:32 Rayls: listing EnygmaRelay transactions
+20:05:40 Rayls: 750 transactions up to block 28050000
+20:05:43 Rayls: 0/750
+20:06:15 Rayls: 50/750
+20:06:43 Rayls: 100/750
+20:07:09 Rayls: 150/750
+20:07:39 Rayls: 200/750
+20:08:10 Rayls: 250/750
+20:08:39 Rayls: 300/750
+20:09:08 Rayls: 350/750
+20:09:35 Rayls: 400/750
+20:10:02 Rayls: 450/750
+20:10:30 Rayls: 500/750
+20:10:57 Rayls: 550/750
+20:11:29 Rayls: 600/750
+20:11:59 Rayls: 650/750
+20:12:50 Rayls: 700/750
+20:13:32 Zama: eth_getLogs
+20:13:45 ERROR in zama_ethereum.json: Traceback (most recent call last):
+  File "/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py", line 293, in main
     files[name] = dump(name, fn())
                              ^^^^
-  File "/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py", line 206, in scan_zama
+  File "/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py", line 224, in scan_zama
     res = rpc("eth_getLogs", [{"address": tk["wrapper"], "topics": [CONF_TRANSFER_TOPIC],
           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py", line 88, in rpc
-    raise RuntimeError(f"RPC failed: {method} ({err})")
-RuntimeError: RPC failed: eth_getLogs ({'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode'})
+  File "/home/runner/work/confidential-evm-observer-check/confidential-evm-observer-check/scripts/scan.py", line 90, in rpc
+    if j.get("result") is not None:
+       ^^^^^
+AttributeError: 'str' object has no attribute 'get'
 
-19:50:19 Sapphire: Nexus transactions
-19:51:05 Rayls: listing EnygmaRelay transactions
-19:51:59 Rayls: 750 transactions up to block 28050000
-19:51:59 Rayls: 0/750
-19:52:25 Rayls: 50/750
-19:52:52 Rayls: 100/750
-19:53:19 Rayls: 150/750
-19:53:47 Rayls: 200/750
-19:54:14 Rayls: 250/750
-19:54:41 Rayls: 300/750
-19:55:10 Rayls: 350/750
-19:55:39 Rayls: 400/750
-19:56:05 Rayls: 450/750
-19:56:34 Rayls: 500/750
-19:57:03 Rayls: 550/750
-19:57:30 Rayls: 600/750
-19:58:00 Rayls: 650/750
-19:58:31 Rayls: 700/750
-19:59:01 finished with errors in ['zama_ethereum.json']
+20:13:45 finished with errors in ['zama_ethereum.json']
