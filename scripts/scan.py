@@ -56,7 +56,7 @@ def log(*a):
     print(datetime.now(timezone.utc).strftime("%H:%M:%S"), *a, flush=True)
 
 
-def get(url, params=None, tries=7):
+def get(url, params=None, tries=9):
     err = None
     for i in range(tries):
         try:
@@ -65,10 +65,11 @@ def get(url, params=None, tries=7):
                 return r.json()
             if r.status_code == 404:
                 return None
-            err = f"HTTP {r.status_code}"
-        except requests.RequestException as e:
-            err = str(e)
-        time.sleep(2 + 3 * i)
+            err = f"HTTP {r.status_code}: {r.text[:200]}"
+        except (requests.RequestException, ValueError) as e:
+            err = str(e)[:200]
+        log(f"retry {i + 1}/{tries} {url} ({err})")
+        time.sleep(3 + 5 * i)
     raise RuntimeError(f"GET failed: {url} {params} ({err})")
 
 
@@ -265,19 +266,26 @@ def dump(name, obj):
 
 
 def main():
+    import traceback
     started = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    files = {}
-    files["own_txs.json"] = dump("own_txs.json", scan_own())
-    files["rayls_enygma_public.json"] = dump("rayls_enygma_public.json", scan_rayls())
-    files["zama_ethereum.json"] = dump("zama_ethereum.json", scan_zama())
-    files["oasis_sapphire.json"] = dump("oasis_sapphire.json", scan_sapphire())
+    files, errors = {}, {}
+    for name, fn in (("own_txs.json", scan_own), ("zama_ethereum.json", scan_zama),
+                     ("oasis_sapphire.json", scan_sapphire), ("rayls_enygma_public.json", scan_rayls)):
+        try:
+            files[name] = dump(name, fn())
+        except Exception:
+            errors[name] = traceback.format_exc()[-1500:]
+            log(f"ERROR in {name}:", errors[name])
     manifest = {"started_utc": started, "finished_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                 "runner": os.environ.get("GITHUB_RUN_ID") and
                 f"https://github.com/{os.environ.get('GITHUB_REPOSITORY')}/actions/runs/{os.environ.get('GITHUB_RUN_ID')}",
-                "sha256": {k: hashlib.sha256(open(p, "rb").read()).hexdigest() for k, p in files.items()}}
+                "sha256": {k: hashlib.sha256(open(p, "rb").read()).hexdigest() for k, p in files.items()},
+                "errors": errors}
     with open(os.path.join(OUT, "manifest.json"), "w") as f:
         json.dump(manifest, f, indent=1, sort_keys=True)
-    log("done")
+    log("done" if not errors else f"finished with errors in {sorted(errors)}")
+    if errors:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

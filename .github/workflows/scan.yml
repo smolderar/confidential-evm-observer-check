@@ -6,10 +6,13 @@ on:
     paths: ["scripts/**", ".github/workflows/scan.yml"]
 permissions:
   contents: write
+concurrency:
+  group: scan
+  cancel-in-progress: true
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -17,9 +20,13 @@ jobs:
           python-version: "3.12"
       - run: pip install requests==2.32.3
       - name: Scan (read-only)
-        run: python3 scripts/scan.py results
+        shell: bash
+        run: |
+          rm -rf results && mkdir -p results
+          python3 scripts/scan.py results 2>&1 | tee results/scan-log.txt
       - name: Check (re-derive every number, verify hashes)
-        run: python3 scripts/check.py results
+        shell: bash
+        run: python3 scripts/check.py results 2>&1 | tee results/check-log.txt
       - name: Tamper test (an edited raw file must fail the check)
         run: |
           cp -r results /tmp/tampered
@@ -29,11 +36,13 @@ jobs:
           d = json.load(open(p)); d["events"] = d["events"][1:]
           json.dump(d, open(p, "w"))
           EOF
-          if python3 scripts/check.py /tmp/tampered; then echo "tamper test FAILED (edit not caught)"; exit 1; else echo "tamper test passed (edit caught)"; fi
-      - name: Commit results
+          if python3 scripts/check.py /tmp/tampered > /dev/null; then echo "tamper test FAILED (edit not caught)"; exit 1; else echo "tamper test passed (edit caught)"; fi
+      - name: Commit results and logs
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add results
-          git commit -m "Scan results, run ${{ github.run_id }}" || echo "nothing to commit"
+          git add -A results
+          git commit -m "Scan results and logs, run ${{ github.run_id }} (${{ job.status }})" || echo "nothing to commit"
+          git pull --rebase origin main || true
           git push
