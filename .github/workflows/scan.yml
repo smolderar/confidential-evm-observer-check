@@ -1,0 +1,39 @@
+name: scan
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/scan.yml"]
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Scan (read-only)
+        run: python3 scripts/scan.py results
+      - name: Check (re-derive every number, verify hashes)
+        run: python3 scripts/check.py results
+      - name: Tamper test (an edited raw file must fail the check)
+        run: |
+          cp -r results /tmp/tampered
+          python3 - <<'EOF'
+          import json
+          p = "/tmp/tampered/raw/zama_ethereum.json"
+          d = json.load(open(p)); d["events"] = d["events"][1:]
+          json.dump(d, open(p, "w"))
+          EOF
+          if python3 scripts/check.py /tmp/tampered; then echo "tamper test FAILED (edit not caught)"; exit 1; else echo "tamper test passed (edit caught)"; fi
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results
+          git commit -m "Scan results, run ${{ github.run_id }}" || echo "nothing to commit"
+          git push
